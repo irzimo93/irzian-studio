@@ -1,439 +1,188 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08040f">
-  <meta name="description" content="IRZIAN STUDIO — Software, Automation and Digital Products. Built with Trust. Made to Last.">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="IRZIAN STUDIO — independent software, automation and digital products. Built with Trust. Made to Last.">
+  <meta property="og:title" content="IRZIAN STUDIO — Built to Last">
+  <meta property="og:description" content="Software, automation and digital products, built with a long view of the future.">
   <title>IRZIAN STUDIO — Built to Last</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="/styles.css">
 </head>
-
 <body>
-
-<header class="site-header">
-  <a class="brand" href="/" aria-label="IRZIAN STUDIO home">
-    <span class="brand-mark">I<span>.</span></span>
-    <span class="brand-name">IRZIAN <small>STUDIO</small></span>
-  </a>
-
-  <nav aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#divisions">Our fields</a>
-    <a href="#roadmap">Roadmap</a>
-  </nav>
-
-  <a class="header-link" href="mailto:hello@irzian.com">Contact</a>
-</header>
-
-<main>
-
-  <!-- OFFICIAL IRZIAN BRAND EMBLEM -->
-  <section class="brand-emblem" aria-label="Official IRZIAN brand emblem">
-
-    <div class="emblem-glow"></div>
-
-    <div class="emblem-frame">
-
-      <!-- SILVER ROYAL CROWN WITH PURPLE FOUNDER M -->
-      <div class="crown">
-        <svg viewBox="0 0 180 110" role="img" aria-label="Silver royal crown with purple M">
-
-          <defs>
-            <linearGradient id="crownSilver" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#ffffff"/>
-              <stop offset="30%" stop-color="#dce0e8"/>
-              <stop offset="55%" stop-color="#8992a5"/>
-              <stop offset="80%" stop-color="#f5f5ff"/>
-              <stop offset="100%" stop-color="#aeb5c5"/>
-            </linearGradient>
-
-            <linearGradient id="crownPurple" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#e9dcff"/>
-              <stop offset="45%" stop-color="#a78bfa"/>
-              <stop offset="100%" stop-color="#6d28d9"/>
-            </linearGradient>
-
-            <filter id="crownGlow">
-              <feGaussianBlur stdDeviation="2" result="blur"/>
-              <feMerge>
-                <feMergeNode in="blur"/>
-                <feMergeNode in="SourceGraphic"/>
-              </feMerge>
-            </filter>
-          </defs>
-
-          <!-- Crown structure -->
-          <path
-            d="M25 68 L12 22 L52 48 L90 5 L128 48 L168 22 L155 68 Z"
-            fill="url(#crownSilver)"
-            stroke="#ffffff"
-            stroke-width="2"
-            stroke-linejoin="round"
-          />
-
-          <!-- Silver crown band -->
-          <path
-            d="M25 78 H155 L148 91 H32 Z"
-            fill="url(#crownSilver)"
-            stroke="#ffffff"
-            stroke-width="2"
-          />
-
-          <!-- Engraved silver details -->
-          <path
-            d="M35 65 L52 48 L65 67
-               M115 67 L128 48 L145 65
-               M72 65 L90 43 L108 65"
-            fill="none"
-            stroke="#737c90"
-            stroke-width="2"
-            opacity="0.85"
-          />
-
-          <!-- Central purple royal jewel -->
-          <circle
-            cx="90"
-            cy="58"
-            r="18"
-            fill="url(#crownPurple)"
-            stroke="#f1eaff"
-            stroke-width="2.5"
-            filter="url(#crownGlow)"
-          />
-
-          <circle
-            cx="90"
-            cy="58"
-            r="13"
-            fill="none"
-            stroke="#e9dcff"
-            stroke-width="1"
-            opacity="0.7"
-          />
-
-          <!-- Founder initial -->
-          <text
-            x="90"
-            y="67"
-            text-anchor="middle"
-            font-family="Georgia, serif"
-            font-size="25"
-            font-weight="bold"
-            fill="#ffffff"
-            stroke="#6d28d9"
-            stroke-width="0.6"
-          >M</text>
-
-          <!-- Crown jewels -->
-          <circle cx="12" cy="18" r="6" fill="#ffffff"/>
-          <circle cx="90" cy="5" r="7" fill="#ffffff"/>
-          <circle cx="168" cy="18" r="6" fill="#ffffff"/>
-
-          <circle cx="52" cy="48" r="3" fill="#ffffff"/>
-          <circle cx="128" cy="48" r="3" fill="#ffffff"/>
-
-          <!-- Silver highlights -->
-          <path
-            d="M12 22 L25 68 M90 5 L90 39 M168 22 L155 68"
-            fill="none"
-            stroke="#ffffff"
-            stroke-width="1.5"
-            opacity="0.7"
-          />
-
-        </svg>
-      </div>
-
-      <!-- DIGITAL FARAVAHAR INSPIRED SYMBOL -->
-      <div class="emblem-symbol">
-        <svg viewBox="0 0 320 260" role="img" aria-label="Silver digital Faravahar inspired symbol">
-
-          <defs>
-            <linearGradient id="faravaharSilver" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#ffffff"/>
-              <stop offset="55%" stop-color="#aeb8cb"/>
-              <stop offset="100%" stop-color="#f4f4ff"/>
-            </linearGradient>
-          </defs>
-
-          <g fill="none"
-             stroke="url(#faravaharSilver)"
-             stroke-width="5"
-             stroke-linecap="round"
-             stroke-linejoin="round">
-
-            <path d="M160 83 C125 48 80 30 18 28 C52 63 77 92 105 111"/>
-            <path d="M160 83 C195 48 240 30 302 28 C268 63 243 92 215 111"/>
-
-            <path d="M160 83 L160 170"/>
-            <path d="M105 111 L130 140 L160 150 L190 140 L215 111"/>
-
-            <path d="M160 170 C128 184 102 184 77 173"/>
-            <path d="M160 170 C192 184 218 184 243 173"/>
-
-            <path d="M160 170 C147 202 126 220 100 232"/>
-            <path d="M160 170 C173 202 194 220 220 232"/>
-            <path d="M160 170 L160 225"/>
-
-            <path d="M105 111 L50 102"/>
-            <path d="M215 111 L270 102"/>
-
-          </g>
-
-          <g fill="#dce2f0">
-            <circle cx="160" cy="62" r="17"/>
-            <circle cx="160" cy="62" r="8" fill="#5e477e"/>
-          </g>
-
-          <g fill="none" stroke="#c5b5e9" stroke-width="2">
-            <path d="M30 28 L18 15"/>
-            <path d="M290 28 L302 15"/>
-            <path d="M50 102 L35 116"/>
-            <path d="M270 102 L285 116"/>
-            <path d="M100 232 L84 245"/>
-            <path d="M220 232 L236 245"/>
-          </g>
-
-          <g fill="#ffffff">
-            <circle cx="18" cy="15" r="3"/>
-            <circle cx="302" cy="15" r="3"/>
-            <circle cx="35" cy="116" r="3"/>
-            <circle cx="285" cy="116" r="3"/>
-          </g>
-
-        </svg>
-      </div>
-
-      <!-- OFFICIAL BRAND SIGNATURE -->
-      <div class="emblem-wordmark">
-        <h1>IRZIAN</h1>
-        <span class="emblem-subtitle">STUDIO</span>
-        <p>DIGITAL · SOFTWARE · AUTOMATION · WEB3</p>
-      </div>
-
-      <div class="emblem-divider"></div>
-
-      <div class="emblem-signature">
-        <span>BUILT WITH TRUST</span>
-        <span>MADE TO LAST</span>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- HERO -->
-  <section class="hero">
-
-    <div class="eyebrow">
-      <span class="status-dot"></span>
-      INDEPENDENT DIGITAL STUDIO
-    </div>
-
-    <h1>
-      Built with trust.<br>
-      <span>Made to last.</span>
-    </h1>
-
-    <p class="hero-copy">
-      A home for useful software, thoughtful automation,
-      and digital products — built with a long view of the future.
-    </p>
-
-    <div class="hero-actions">
-      <a class="button button-primary" href="#divisions">
-        Explore the studio <span>↗</span>
-      </a>
-
-      <a class="text-link" href="#about">
-        Our foundation <span>↓</span>
-      </a>
-    </div>
-
-    <div class="hero-orbit orbit-one"></div>
-    <div class="hero-orbit orbit-two"></div>
-
-    <div class="hero-core">
-      IRZIAN<span>®</span>
-    </div>
-
-    <div class="hero-caption">
-      EST. 2026 <i></i> BUILT FOR WHAT'S NEXT
-    </div>
-
-  </section>
-
-  <!-- ABOUT -->
-  <section class="intro section" id="about">
-
-    <div class="section-label">01 / THE IDEA</div>
-
-    <div>
-      <h2>
-        One foundation.<br>
-        <span>Room for generations.</span>
-      </h2>
-
-      <p>
-        IRZIAN STUDIO is an enduring umbrella brand:
-        flexible enough to welcome new products, disciplines,
-        and ideas over time, while staying grounded in trust,
-        usefulness, and clear principles.
-      </p>
-    </div>
-
-  </section>
-
-  <!-- DIVISIONS -->
-  <section class="divisions section" id="divisions">
-
-    <div class="section-heading">
-      <div class="section-label">02 / OUR FIELDS</div>
-
-      <h2>
-        Different disciplines.<br>
-        <span>One shared standard.</span>
-      </h2>
-    </div>
-
-    <div class="division-grid">
-
-      <article class="division-card">
-        <span class="card-number">01</span>
-        <div class="card-icon">⌘</div>
-        <h3>IRZIAN Software</h3>
-        <p>Practical software, utilities, and tools designed to solve real problems.</p>
-        <span class="card-state">FOUNDATION</span>
-      </article>
-
-      <article class="division-card">
-        <span class="card-number">02</span>
-        <div class="card-icon">✳</div>
-        <h3>IRZIAN Labs</h3>
-        <p>Research, prototypes, experiments, and the next generation of ideas.</p>
-        <span class="card-state">FOUNDATION</span>
-      </article>
-
-      <article class="division-card">
-        <span class="card-number">03</span>
-        <div class="card-icon">◇</div>
-        <h3>IRZIAN Digital</h3>
-        <p>Digital works, collectibles, and future creative formats.</p>
-        <span class="card-state">PLANNED</span>
-      </article>
-
-      <article class="division-card">
-        <span class="card-number">04</span>
-        <div class="card-icon">↗</div>
-        <h3>IRZIAN Services</h3>
-        <p>Automation and digital services built around clarity and reliability.</p>
-        <span class="card-state">PLANNED</span>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- ROADMAP -->
-  <section class="principle section" id="roadmap">
-
-    <div class="section-label">03 / THE LONG VIEW</div>
-
-    <div class="principle-content">
-
-      <div class="principle-mark">I<span>.</span></div>
-
-      <div>
-        <h2>
-          Built for today.<br>
-          <span>Prepared for tomorrow.</span>
-        </h2>
-
-        <p>
-          Products, a catalog, customer accounts, orders,
-          payments, and collectible experiences will be
-          introduced in stages — only when each layer is
-          ready to serve people responsibly.
-        </p>
-      </div>
-
-    </div>
-
-    <div class="milestones">
-
-      <div>
-        <b>01</b>
-        <span>Brand & foundation</span>
-        <em>IN PROGRESS</em>
-      </div>
-
-      <div>
-        <b>02</b>
-        <span>Products & storefront</span>
-        <em>UP NEXT</em>
-      </div>
-
-      <div>
-        <b>03</b>
-        <span>Services & customer tools</span>
-        <em>PLANNED</em>
-      </div>
-
-      <div>
-        <b>04</b>
-        <span>Digital collectibles</span>
-        <em>FUTURE</em>
-      </div>
-
-      <div>
-        <b>05</b>
-        <span>Long-term stewardship</span>
-        <em>ONGOING</em>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CLOSING -->
-  <section class="closing">
-
-    <div class="section-label">IRZIAN STUDIO / 2026—</div>
-
-    <h2>
-      Make it useful.<br>
-      <span>Make it last.</span>
-    </h2>
-
-    <a class="button button-primary" href="mailto:hello@irzian.com">
-      Get in touch <span>↗</span>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="IRZIAN STUDIO home">
+      <span class="brand-mark">I<span>.</span></span>
+      <span class="brand-word">IRZIAN <small>STUDIO</small></span>
     </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">Studio</a>
+      <a href="#mimo">MIMO collection</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <a class="header-contact" href="mailto:hello@irzian.com">Contact <span aria-hidden="true">↗</span></a>
+  </header>
 
-  </section>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> INDEPENDENT DIGITAL STUDIO</div>
+        <h1>Built with trust.<br><span>Made to last.</span></h1>
+        <p class="hero-lead">A home for useful software, thoughtful automation, and original digital work — built with a long view of the future.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#mimo">Explore MIMO <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#about">Discover the studio <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> EST. 2026 <span class="note-separator">/</span> BUILT FOR WHAT'S NEXT</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-outer"></div>
+        <div class="hero-orbit orbit-middle"></div>
+        <div class="hero-orbit orbit-inner"></div>
+        <div class="hero-star star-a">✦</div>
+        <div class="hero-star star-b">✧</div>
+        <div class="hero-core">
+          <span class="core-crown">♛</span>
+          <strong>IRZIAN</strong>
+          <small>STUDIO</small>
+          <i>BUILT WITH TRUST</i>
+        </div>
+        <div class="hero-planet planet-a"></div>
+        <div class="hero-planet planet-b"></div>
+      </div>
+    </section>
 
-</main>
+    <div class="discipline-bar" aria-label="Studio disciplines">
+      <span>SOFTWARE</span><i></i><span>AUTOMATION</span><i></i><span>DIGITAL PRODUCTS</span><i></i><span>WEB3</span>
+    </div>
 
-<!-- FOOTER -->
-<footer>
+    <section class="section about-section" id="about">
+      <div class="section-index">01 <span>/</span> THE STUDIO</div>
+      <div class="about-content">
+        <h2>One foundation.<br><span>Room to build more.</span></h2>
+        <div class="about-copy">
+          <p>IRZIAN STUDIO is an independent digital studio bringing practical software, automation, and carefully made digital products together under one lasting identity.</p>
+          <p>We value clarity over noise, usefulness over hype, and trust at every stage of the work.</p>
+        </div>
+      </div>
+    </section>
 
-  <a class="brand footer-brand" href="/">
-    <span class="brand-mark">I<span>.</span></span>
-    <span class="brand-name">IRZIAN <small>STUDIO</small></span>
-  </a>
+    <section class="section fields-section" id="fields">
+      <div class="section-heading">
+        <div>
+          <div class="section-index">02 <span>/</span> OUR FIELDS</div>
+          <h2>Different disciplines.<br><span>One shared standard.</span></h2>
+        </div>
+        <p class="section-aside">Four connected directions. One consistent promise: make useful things, and make them well.</p>
+      </div>
+      <div class="field-grid">
+        <article class="field-card">
+          <span class="field-number">01</span><span class="field-symbol">⌘</span>
+          <h3>IRZIAN Software</h3>
+          <p>Practical tools and focused software designed to solve real problems.</p>
+          <span class="field-state state-active">FOUNDATION</span>
+        </article>
+        <article class="field-card">
+          <span class="field-number">02</span><span class="field-symbol">✳</span>
+          <h3>IRZIAN Labs</h3>
+          <p>Research, prototypes, and experiments that turn good ideas into working products.</p>
+          <span class="field-state state-active">FOUNDATION</span>
+        </article>
+        <article class="field-card">
+          <span class="field-number">03</span><span class="field-symbol">◇</span>
+          <h3>IRZIAN Digital</h3>
+          <p>Original digital art, collectibles, and creative formats.</p>
+          <span class="field-state">IN DEVELOPMENT</span>
+        </article>
+        <article class="field-card">
+          <span class="field-number">04</span><span class="field-symbol">↗</span>
+          <h3>IRZIAN Services</h3>
+          <p>Clear, reliable automation and digital services for people and teams.</p>
+          <span class="field-state">PLANNED</span>
+        </article>
+      </div>
+    </section>
 
-  <p>Built with Trust. Made to Last.</p>
+    <section class="section mimo-section" id="mimo">
+      <div class="section-index">03 <span>/</span> IRZIAN DIGITAL</div>
+      <div class="mimo-heading">
+        <div class="mimo-heading-copy">
+          <div class="collection-kicker"><span class="collection-gem">✦</span> CREATOR COLLECTION</div>
+          <h2>MIMO <span>— LITTLE ORBIT</span></h2>
+          <p>Three little legends from one cosmic world. This showcase includes only the three MIMO pieces confirmed as created in the collection.</p>
+        </div>
+        <div class="collection-counts">
+          <div><strong>03</strong><span>CREATED ITEMS</span></div>
+          <div><strong>01</strong><span>LISTED IN LAST CAPTURE</span></div>
+        </div>
+      </div>
 
-  <span>
-    © <span id="year">2026</span> IRZIAN STUDIO
-  </span>
+      <div class="nft-grid">
+        <article class="nft-card">
+          <div class="nft-art nft-art-001" role="img" aria-label="MIMO number 001 StarKeeper — crowned cosmic kitten with a glowing star companion"></div>
+          <div class="nft-card-body">
+            <div class="nft-card-top"><span class="nft-edition">MIMO / 001</span><span class="nft-status">NOT FOR SALE</span></div>
+            <h3>STARKEEPER</h3>
+            <p>The first little guardian of the orbit.</p>
+            <div class="nft-card-foot"><span>THE LITTLE ORBIT</span><span>01 / 03</span></div>
+          </div>
+        </article>
+        <article class="nft-card">
+          <div class="nft-art nft-art-002" role="img" aria-label="MIMO number 002 Moonlight — crowned cosmic kitten reaching toward a glowing moon"></div>
+          <div class="nft-card-body">
+            <div class="nft-card-top"><span class="nft-edition">MIMO / 002</span><span class="nft-status">NOT FOR SALE</span></div>
+            <h3>MOONLIGHT</h3>
+            <p>A little explorer beneath a thousand stars.</p>
+            <div class="nft-card-foot"><span>THE LITTLE ORBIT</span><span>02 / 03</span></div>
+          </div>
+        </article>
+        <article class="nft-card">
+          <div class="nft-art nft-art-003" role="img" aria-label="MIMO number 003 Star Giver — crowned cosmic kitten offering a shining star"></div>
+          <div class="nft-card-body">
+            <div class="nft-card-top"><span class="nft-edition">MIMO / 003</span><span class="nft-status status-listed">LISTED IN LAST CAPTURE</span></div>
+            <h3>STAR GIVER</h3>
+            <p>A small star, shared with the whole universe.</p>
+            <div class="nft-card-foot"><span>THE LITTLE ORBIT</span><span>03 / 03</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="collection-footnote">Marketplace labels reflect the last Getgems screenshot saved on 4 December 2026; they are not live listing data. Unconfirmed concepts and unminted designs are intentionally not shown.</p>
+    </section>
 
-</footer>
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-index">04 <span>/</span> THE LONG VIEW</div>
+      <div class="roadmap-heading">
+        <h2>Built for today.<br><span>Prepared for tomorrow.</span></h2>
+        <p>IRZIAN grows in deliberate stages. New features arrive when the product, security, and support foundations are ready.</p>
+      </div>
+      <div class="roadmap-list">
+        <div class="roadmap-row roadmap-current"><b>01</b><span>Brand and public foundation</span><em>IN PLACE</em></div>
+        <div class="roadmap-row"><b>02</b><span>First software products and documentation</span><em>NEXT</em></div>
+        <div class="roadmap-row"><b>03</b><span>Product catalogue and service pages</span><em>PLANNED</em></div>
+        <div class="roadmap-row"><b>04</b><span>Customer tools and responsible integrations</span><em>FUTURE</em></div>
+      </div>
+    </section>
 
-<script src="/script.js"></script>
+    <section class="closing-section">
+      <div class="closing-orb" aria-hidden="true"></div>
+      <div class="section-index">IRZIAN STUDIO <span>/</span> 2026—</div>
+      <h2>Make it useful.<br><span>Make it last.</span></h2>
+      <a class="button button-primary" href="mailto:hello@irzian.com">Get in touch <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark">I<span>.</span></span>
+      <span class="brand-word">IRZIAN <small>STUDIO</small></span>
+    </a>
+    <p>Built with Trust. Made to Last.</p>
+    <span class="copyright">© <span id="year">2026</span> IRZIAN STUDIO</span>
+  </footer>
+  <script src="/script.js"></script>
 </body>
 </html>
